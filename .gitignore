@@ -1,8 +1,6 @@
 node_modules
-.env
 dist
 build
-.vscode
 
 # Playwright
 /test-results/
@@ -10,3 +8,4 @@ build
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+config.bat
